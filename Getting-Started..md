@@ -32,7 +32,16 @@ okay, now we are going to run the following command
 
 this is going to install all of the swish components and recognized apps
 
+at this time you have a few more things to do to get you all set. s
 
+
+1.) Start the app
+    ./manage.py runserver 0.0.0.0:8000
+
+2.) Go into your admin 
+    /admin/
+
+-- start creating
 
 
 
