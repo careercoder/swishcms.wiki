@@ -1,6 +1,6 @@
-Hi and thank you for choosing SWISHcms.
+# Hi and thank you for choosing SWISHcms.
 
-SWISH stands for See What I See, Hopefully.
+## SWISH stands for See What I See, Hopefully.
 
 It is my gift back to the world of Django. It is something I hope allows developers to create applications faster than they have ever. Our interest is to become an amazing solution out of the box, solve as many common problems as we can while giving a good and unique experience. We have a lot to go but we are working hard on it 
 Let's get started.
@@ -14,14 +14,14 @@ Okay,
 After you have copied the swish getting started run the following commands
 
 
-./manage.py makemigrations
-./manage.py migrate
+    ./manage.py makemigrations
+    ./manage.py migrate
 
 this will create and install a local database, change settings.py to your own but for testing this works great.
  
 after this go ahead and create and admin
 
-./manage.py createsuperuser
+    ./manage.py createsuperuser
 
 do your thing
 
